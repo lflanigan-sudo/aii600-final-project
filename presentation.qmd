@@ -1,84 +1,234 @@
+
 ---
-title: "Conservative Luxury Watch Auction Valuation"
-subtitle: "AII 600 · Three-minute team presentation"
 format:
   revealjs:
-    theme: simple
+    theme: dark
     embed-resources: true
-    self-contained-math: true
-    slide-number: false
     width: 1280
     height: 720
-    margin: 0
     transition: fade
     controls: true
     navigation-mode: linear
+    slide-number: false
     center: false
 ---
 
 <style>
-
-:root{--bg:#0c1116;--panel:#172029;--gold:#d8b779;--cream:#f4efe5;--muted:#aab5bd;--line:#38434c;--green:#a4d5bf}
-
-.watch-slide{display:flex;flex-direction:column;justify-content:center;min-height:610px;padding:25px 42px;background:radial-gradient(ellipse at 100% 0%,#24303b 0%,#0c1116 53%);color:#f4efe5}
-.eyebrow{color:var(--gold);font-size:14px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:14px}.section{font-size:clamp(40px,4.8vw,66px);font-weight:750;letter-spacing:-.04em;margin:0 0 18px;line-height:1.05}.lead{font-size:clamp(20px,2.15vw,29px);line-height:1.28;max-width:1150px;margin:0 0 22px}.muted{color:var(--muted)}.gold{color:var(--gold)}.small{font-size:17px;line-height:1.45}.fine{font-size:14px;line-height:1.45;color:var(--muted)}.card{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:14px;padding:20px 25px}.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}.metric{font-size:clamp(38px,4vw,60px);font-weight:750;letter-spacing:-.045em;color:var(--gold)}.metriclabel{font-size:15px;color:var(--muted)}.two{display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:stretch}.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}.chartbox{border:1px solid var(--line);border-radius:14px;padding:20px 24px;background:#131c24}.charttitle{font-size:17px;font-weight:700;margin-bottom:12px}.barrow{display:grid;grid-template-columns:170px 1fr 90px;gap:12px;align-items:center;margin:11px 0;font-size:15px}.track{height:17px;border-radius:3px;background:#28333d;overflow:hidden}.fill{height:100%;background:#d8b779}.fill.base{background:#697b8b}.notice{border-left:3px solid var(--gold);padding-left:17px;font-size:17px;line-height:1.42;color:#d4dadc}.foot{position:absolute;bottom:22px;left:7vw;right:7vw;display:flex;justify-content:space-between;color:#84929d;font-size:12px;letter-spacing:.06em}.pill{border:1px solid #62573e;border-radius:100px;padding:7px 13px;font-size:13px;color:var(--gold);display:inline-block}.rule{font-size:clamp(23px,2.5vw,33px);font-weight:700;line-height:1.25}.controls{position:fixed;right:22px;bottom:18px;display:flex;gap:8px;z-index:3}.controls button{cursor:pointer;border:1px solid #55616c;background:#18232b;color:var(--cream);border-radius:7px;padding:9px 13px;font-size:14px}#notes{display:none;position:fixed;bottom:65px;left:14%;right:14%;max-height:42vh;overflow:auto;background:#f7f5f0;color:#14212b;padding:20px 24px;box-shadow:0 10px 45px #000a;border-radius:8px;z-index:4;font-size:16px;line-height:1.55}.points{padding-left:22px;font-size:17px;line-height:1.5}.points li{margin:8px 0}table{border-collapse:collapse;width:100%;font-size:16px}th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left}td:last-child,th:last-child{text-align:right}th{color:var(--gold);font-weight:650}tr.best{background:#283026;color:var(--cream);font-weight:700}.subline{font-size:16px;color:var(--muted);margin-bottom:17px}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.stat{text-align:center}.stat .metric{font-size:48px}.tag{display:inline-block;border:1px solid #62573e;color:var(--gold);border-radius:5px;padding:5px 9px;font-size:14px;margin-top:8px}
-@media(max-width:850px){.two,.split{grid-template-columns:1fr}.watch-slide{justify-content:flex-start!important;padding-bottom:95px}.section{font-size:40px}.lead{font-size:23px}.foot{bottom:55px}}@media print{ .watch-slide,.watch-slide{display:flex!important;position:relative;page-break-after:always;width:1280px;height:720px;padding:65px 95px;overflow:hidden}.controls,#notes{display:none!important}}
-
-/* Reused original custom wristwatch illustration from the prior presentation. */
-.watch-features{display:grid;grid-template-columns:minmax(135px,1fr) minmax(125px,190px);gap:6px;align-items:center}
-.watch-features .points{margin:0;padding-left:22px}
-.watch-art{display:block;width:100%;max-width:190px;max-height:290px;margin:auto;filter:drop-shadow(0 12px 18px rgba(0,0,0,.45))}
-@media(max-width:950px){.watch-features{grid-template-columns:minmax(100px,1fr) 120px}.watch-art{max-height:200px}}
-@media(max-width:650px){.watch-features{grid-template-columns:1fr 125px}.watch-art{max-height:185px}}
-
-.reveal .slides {text-align:left} .reveal .slides section {height:100%;} .reveal .watch-slide{box-sizing:border-box;height:100%;min-height:0;overflow:hidden} .reveal .watch-slide .section{font-size:clamp(36px,4.5vw,64px)} .reveal .watch-slide .lead{font-size:clamp(20px,2.2vw,31px)} .reveal .watch-slide .foot{position:static;margin-top:auto;padding-top:8px} .reveal .watch-slide .watch{max-height:390px} .reveal .watch-slide .metric{font-size:50px} .reveal .watch-slide .card{padding:18px 22px} .reveal .watch-slide .chartbox{padding:14px 18px} .reveal .watch-slide p{margin-top:10px;margin-bottom:10px} .reveal .watch-slide .two{gap:30px} .reveal .watch-slide .split{gap:16px} .reveal .watch-slide .barrow{margin:7px 0} .reveal .watch-slide svg{max-width:100%}
-
+.reveal {
+  background: #08151c;
+  color: #f5f1e8;
+  font-size: 28px;
+}
+.reveal h2 {
+  color: #d4af68;
+  font-family: Georgia, serif;
+  font-size: 1.8em;
+  text-transform: none;
+}
+.reveal strong {
+  color: #d4af68;
+}
+.reveal table {
+  font-size: 0.85em;
+  width: 100%;
+}
+.reveal th {
+  color: #d4af68;
+}
 </style>
 
-## {visibility="hidden"}
+## The Business Problem
 
-::: {=html}
-<div class="watch-slide">
-<div class="eyebrow">AII 600 · Luxury watch auction valuation · Business case · 0:00–0:40</div><h1 class="section">Finding promising watches without overpaying</h1><p class="subline">4,662 deduplicated sales · Sotheby's and Bonhams · Rolex / Cartier / Omega · 2021–2026</p><div class="two"><div class="card"><div class="kicker">Proposed review screen</div><div class="rule">Predicted <span class="gold">q33</span> ≥ <span class="gold">1.10 ×</span> catalogue estimate midpoint</div><p class="small">A flagged lot earns a two-minute human check—not an automatic bid.</p><p class="fine">10% is an unoptimized starting threshold; test 20% if review volume becomes unmanageable. No usable estimate → no flag.</p></div><div class="card"><div class="kicker">Five pre-auction inputs</div><div class="watch-features"><ol class="points"><li>Brand</li><li>Normalized model</li><li>Case body</li><li>Movement</li><li>Age at sale</li></ol><svg aria-label="Illustrated luxury mechanical wristwatch with gold bezel and dark leather strap" class="watch-art" role="img" viewbox="0 0 440 500"><defs><lineargradient id="strap" x1="0" x2="1"><stop stop-color="#191c21"></stop><stop offset=".5" stop-color="#3a3430"></stop><stop offset="1" stop-color="#10141b"></stop></lineargradient><lineargradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5dfaa"></stop><stop offset=".4" stop-color="#a37c3d"></stop><stop offset=".7" stop-color="#e6c984"></stop><stop offset="1" stop-color="#755c37"></stop></lineargradient><radialgradient id="face"><stop stop-color="#26323b"></stop><stop offset="1" stop-color="#0b1016"></stop></radialgradient></defs><path d="M163 0 Q220 26 277 0 L286 153 276 351 267 500 Q220 477 173 500 L164 350 154 155Z" fill="url(#strap)" stroke="#574b39" stroke-width="3"></path><path d="M177 0L184 136M263 0L256 136M187 364L181 500M253 364L259 500" opacity=".5" stroke="#9b825c" stroke-dasharray="4 7"></path><rect fill="url(#metal)" height="38" rx="7" width="30" x="300" y="233"></rect><circle cx="220" cy="252" fill="#15191e" r="154" stroke="url(#metal)" stroke-width="19"></circle><circle cx="220" cy="252" fill="url(#face)" r="135" stroke="#c3a46b" stroke-width="3"></circle><circle cx="220" cy="252" fill="none" r="116" stroke="#6c6858" stroke-width="1"></circle><line stroke="#d7c9a7" stroke-width="3" transform="rotate(0 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(6 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(12 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(18 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(24 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(30 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(36 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(42 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(48 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(54 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(60 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(66 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(72 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(78 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(84 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(90 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(96 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(102 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(108 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(114 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(120 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(126 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(132 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(138 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(144 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(150 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(156 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(162 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(168 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(174 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(180 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(186 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(192 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(198 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(204 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(210 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(216 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(222 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(228 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(234 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(240 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(246 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(252 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(258 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(264 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(270 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(276 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(282 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(288 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(294 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(300 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(306 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(312 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(318 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(324 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="3" transform="rotate(330 220 252)" x1="220" x2="220" y1="132" y2="148"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(336 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(342 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(348 220 252)" x1="220" x2="220" y1="132" y2="140"></line><line stroke="#d7c9a7" stroke-width="1" transform="rotate(354 220 252)" x1="220" x2="220" y1="132" y2="140"></line><text fill="#d8b779" font-size="14" letter-spacing="3" text-anchor="middle" x="220" y="195">CHRONOMETER</text><text fill="#b9b8af" font-size="10" letter-spacing="2" text-anchor="middle" x="220" y="326">AUTOMATIC</text><line stroke="#eee0bc" stroke-linecap="round" stroke-width="8" transform="rotate(22 220 252)" x1="220" x2="220" y1="252" y2="171"></line><line stroke="#e6d3a8" stroke-linecap="round" stroke-width="5" transform="rotate(124 220 252)" x1="220" x2="220" y1="252" y2="180"></line><line stroke="#b8875e" stroke-width="2" transform="rotate(256 220 252)" x1="220" x2="220" y1="252" y2="153"></line><circle cx="220" cy="252" fill="#d8b779" r="8"></circle></svg></div></div></div><p class="notice" style="margin-top:20px">The 2:1 overestimation penalty balances capital protection against missing attractive deals; it sets q33, separately from the 10% screening margin.</p><div class="foot"><span>Conservative valuation · Rolex / Cartier / Omega</span><span>1 / 4</span></div>
-</div>
-:::
+### Find promising auction opportunities without overpaying
 
-::: {.notes}
-Jordan — business case (about 40 seconds). High-end watch prices reflect craftsmanship, scarce production and collector demand. Auction houses and the secondary market offer observable prices, but two prestigious houses may represent a selective, higher-end clientele. Our question is not what to buy automatically: it is which Rolex, Cartier or Omega auction lots merit a closer look. The five available pre-auction inputs are brand, normalized model, case body, movement and age. We propose a 10% margin over the catalogue estimate midpoint for an initial flag; this has not been optimized. A flag triggers a roughly two-minute review. At higher volume, test a 20% margin to reduce review burden.
-:::
+- Luxury watches can command substantial auction prices.
+- Buyers have limited capital and incomplete information.
+- Overpaying ties up capital, while missing an undervalued watch creates an opportunity cost.
 
-## {visibility="hidden"}
+### Our objective
 
-::: {=html}
-<div class="watch-slide">
-<div class="eyebrow">AII 600 · Luxury watch auction valuation · Original model & experiments · 0:40–1:30</div><h1 class="section">Why the five-feature booster won</h1><p class="lead">2024 tests favored GBQR; changing model class mattered more than adding listing features.</p><div class="two" style="grid-template-columns:1.28fr .72fr"><div class="chartbox"><div class="charttitle">2024 chronological validation · n = 802</div><div class="fine">Mean dollar pinball loss · lower is better</div><div class="barrow"><span>Brand q33</span><div class="track"><div class="fill base" style="width:97.4%"></div></div><b style="text-align:right">$4,380.90</b></div><div class="barrow"><span>Linear q33</span><div class="track"><div class="fill base" style="width:88.3%"></div></div><b style="text-align:right">$3,975.74</b></div><div class="barrow"><span>CatBoost</span><div class="track"><div class="fill base" style="width:73.8%"></div></div><b style="text-align:right">$3,321.24</b></div><div class="barrow"><span>IQN</span><div class="track"><div class="fill base" style="width:71.3%"></div></div><b style="text-align:right">$3,207.60</b></div><div class="barrow"><span>GBQR</span><div class="track"><div class="fill" style="width:70.4%"></div></div><b style="text-align:right">$3,168.73</b></div></div><div class="card"><div class="kicker">Compared with linear</div><div class="metric">−20.30%</div><p class="metriclabel">$807.01 less mean pinball per watch — <b>not money saved</b></p><div style="height:15px"></div><div class="kicker">Feature experiments</div><p class="small">Tested extra-feature bundles did not improve overall loss; box and papers may matter for rare, high-value pieces.</p></div></div><p class="fine" style="margin-top:15px">IQN was close ($38.87 higher); the date-clustered bootstrap did not establish a clear advantage. Trained through 2023; validated on 2024.</p><div class="foot"><span>Conservative valuation · Rolex / Cartier / Omega</span><span>2 / 4</span></div>
-</div>
-:::
+Use machine learning to identify potentially undervalued watches for further investigation.
+
+**Initial screening rule:** Flag listings priced at least 10% below their predicted conservative auction value.
+
+**A flag means investigate, not buy.**
 
 ::: {.notes}
-Jordan introduces the original model; Speaker 3 presents comparisons (about 50 seconds total). Overestimating value is costlier than overlooking a deal because capital tied up in a bad purchase is hard to recover. We chose a 2:1 penalty rather than 3:1, which could be excessively cautious. This implies a 33rd-percentile prediction, not a purchase probability. Models used the same five basic inputs. On the chronological 2024 validation set of 802 lots, GBQR dollar pinball loss was $3,168.73 versus $3,975.74 for linear q33: 20.30% lower. IQN was close and not decisively worse. Tested feature bundles added little overall, although box and papers could matter greatly for specific rare watches. A separate rebuild yielded worse results; its cause is not established.
+Jordan — 40 seconds.
+
+Our business problem is identifying promising auction opportunities without overpaying. Buyers have limited capital, and both overpaying and missing a deal carry costs.
+
+We propose using machine learning to screen auction listings. The 10% discount is an initial review trigger, not an optimized purchase threshold. A flagged watch requires further investigation.
 :::
 
-## {visibility="hidden"}
+## The Original Model
 
-::: {=html}
-<div class="watch-slide">
-<div class="eyebrow">AII 600 · Luxury watch auction valuation · Validation & risks · 1:30–2:15</div><h1 class="section">A better score is not a guarantee</h1><p class="lead">Only 23.80% of 2026 sales fell at or below predicted q33, versus the 33.33% target.</p><div class="two" style="grid-template-columns:1.2fr .8fr"><div class="chartbox"><div class="charttitle">2026 observed share at or below predicted q33</div><div class="fine">Expected target: 33.33%</div><div class="barrow"><span>Target</span><div class="track"><div class="fill base" style="width:83.3%"></div></div><b style="text-align:right">33.33%</b></div><div class="barrow"><span>All watches</span><div class="track"><div class="fill" style="width:59.5%"></div></div><b style="text-align:right">23.80%</b></div><div class="barrow"><span>Cartier</span><div class="track"><div class="fill" style="width:53.3%"></div></div><b style="text-align:right">21.31%</b></div><div class="barrow"><span>Omega</span><div class="track"><div class="fill" style="width:78.5%"></div></div><b style="text-align:right">31.39%</b></div><div class="barrow"><span>Rolex</span><div class="track"><div class="fill" style="width:53.5%"></div></div><b style="text-align:right">21.40%</b></div></div><div class="card"><div class="kicker">Separate 80% prediction interval</div><div class="metric">78.43%</div><div class="metriclabel">2024 coverage</div><div style="height:15px"></div><div class="metric">72.65%</div><div class="metriclabel">2026 coverage</div><p class="fine">$650.96 adjustment learned from 2023 only; q33 unchanged.</p></div></div><p class="notice" style="margin-top:18px">GBQR still had lower 2026 pinball ($5,540 vs. $6,538), but its low q33 may distort screening flags. The later window is not an untouched test set.</p><div class="foot"><span>Conservative valuation · Rolex / Cartier / Omega</span><span>3 / 4</span></div>
-</div>
+### Predict a conservative auction value
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+**Data**
+
+- 4,664 eligible auction sales
+- Sotheby's and Bonhams
+- Rolex, Cartier and Omega
+- 2021–2026
+
+**Target**
+
+Recorded auction sale price in dollars.
+
 :::
+
+::: {.column width="50%"}
+
+**Five observable inputs**
+
+- Brand
+- Normalized model
+- Case material
+- Movement
+- Watch age at sale
+
+**Model objective**
+
+Estimate the 33rd percentile of the conditional auction price distribution.
+
+:::
+
+::::
+
+### Asymmetric cost of prediction errors
+
+Overestimating auction value is assumed to be twice as costly as underestimating it.
+
+$$
+\tau = \frac{1}{2+1} \approx 0.333
+$$
 
 ::: {.notes}
-Speaker 3 — strongest challenge (about 45 seconds). We should not confuse low dollar pinball loss with reliable probabilities or investment returns. In 2026, only 23.80% of prices fell at or below the GBQR predicted q33 versus a 33.33% target. Separate 80% interval coverage fell from 78.43% in 2024 to 72.65% in 2026. The data come from two high-end auction houses and may not generalize to ordinary dealer transactions. Auction prices can reflect premiums, market cycles, condition and provenance. A different objective, such as stricter calibration or fewer manual reviews, could change our model choice.
+Lena - 40 seconds.
+
+Our original model uses five observable watch characteristics available before the auction.
+
+Rather than predicting the average auction price, we estimate the 33rd percentile because we assume overestimation is twice as costly as underestimation.
+
+The target is the recorded auction sale price, not net resale profit.
+
+The HTML reports 4,664 eligible sales, while the earlier QMD reported 4,662 deduplicated sales. Confirm the distinction before presenting.
 :::
 
-## {visibility="hidden"}
+## What Our Experiments Showed
 
-::: {=html}
-<div class="watch-slide">
-<div class="eyebrow">AII 600 · Luxury watch auction valuation · Conclusion · 2:15–3:00</div><h1 class="section">A shortlist, not a buying algorithm</h1><p class="lead">Different models flag different lots. The next step is selective review, not automatic trading.</p><div class="statrow"><div class="card stat"><div class="metric">139</div><div class="metriclabel">GBQR-only flags</div></div><div class="card stat"><div class="metric">64</div><div class="metriclabel">Linear-only flags</div></div><div class="card stat"><div class="metric">203</div><div class="metriclabel">Different decisions</div></div></div><div class="two" style="margin-top:22px"><div class="card"><div class="kicker">Limits to profitability claims</div><ul class="points"><li>Some verified Bonhams prices include buyer's premium.</li><li>Catalogue estimate publication timing is unverified.</li><li>No complete acquisition, resale, or net-profit records; craftsmanship, condition and provenance still require judgment.</li></ul></div><div class="card"><div class="kicker">Final recommendation</div><p class="small"><b>Use five-feature GBQR to rank candidates for human review, starting with the illustrative 10% margin.</b></p><p class="small">Reconsider if future data reverse the loss advantage, brand-level calibration becomes essential, or verified hammer-price data require refitting.</p><span class="tag">Profitability not established</span></div></div><div class="foot"><span>Conservative valuation · Rolex / Cartier / Omega</span><span>4 / 4</span></div>
-</div>
+### 2024 validation — 802 auction sales
+
+| Model | Mean pinball loss |
+|:---|---:|
+| Brand median baseline | $4,520.62 |
+| Linear quantile regression | $3,975.74 |
+| CatBoost | $3,321.24 |
+| Implicit Quantile Network (IQN) | $3,207.60 |
+| **Gradient Boosting Quantile Regression** | **$3,168.73** |
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+### 20.3% lower loss
+
+GBQR reduced average pinball loss by $807.01 compared with linear quantile regression.
+
 :::
+
+::: {.column width="50%"}
+
+### Calibration risk
+
+In 2026, 23.8% of sales fell at or below predicted q33, compared with the expected 33.3%.
+
+:::
+
+::::
+
+Additional tested watch characteristics did not improve overall validation loss.
+
+**Model selection mattered more than adding features in our experiments.**
 
 ::: {.notes}
-Anya — conclusion (about 45 seconds). On 762 comparable 2024 lots, GBQR and linear q33 disagreed on 203 review flags: 139 GBQR-only and 64 linear-only. This shows that model selection changes analyst workload, not proven profit. We would rank candidates by potential upside and review them manually for authenticity, condition, provenance, transaction costs and resale liquidity. The 10% margin is a starting point, not a validated optimal threshold; at scale we would compare 10% and 20% based on review capacity and missed opportunities. Revisit the recommendation if fresh data erase the loss advantage, calibration is critical, or verified transaction economics change the decision. Each team member should be ready to defend the choice, rejected alternative, strongest check, and what would change it.
+55 seconds.
+
+We compared five models using 2024 validation data.
+
+GBQR achieved the lowest observed mean pinball loss, improving on linear quantile regression by 20.3%, or $807.01 per observation in prediction loss. This is not realized financial savings.
+
+IQN performed nearly as well. GBQR's observed loss was approximately 1.21% lower than IQN's, but the date-clustered bootstrap did not establish a clear advantage.
+
+Additional tested feature bundles did not improve overall validation loss.
+
+The 2026 calibration results suggest that predictions were too low in aggregate. This highlights the need to monitor changing market conditions.
+
+The later evaluation window is not an untouched test set.
+
+Confirm the baseline definition: the HTML reports brand median at $4,520.62, while the earlier QMD reported brand q33 at $4,380.90.
+:::
+
+## Recommendation: Screen, Then Verify
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+### Recommended approach
+
+1. Predict conservative auction value using five-feature GBQR.
+2. Flag listings priced at least 10% below predicted value.
+3. Rank candidates by potential value.
+4. Verify condition, provenance, fees and liquidity before purchasing.
+
+### Business opportunity
+
+An AI-powered watch deal scouting service offering curated auction alerts to collectors, dealers and resellers.
+
+Potential revenue: subscriptions or research fees.
+
+:::
+
+::: {.column width="50%"}
+
+### What would change our recommendation?
+
+- Deteriorating performance in new market periods.
+- Excessive false leads or manual review workload.
+- Auction-house or brand selection bias.
+- Transaction costs that eliminate potential discounts.
+
+### What remains to be validated?
+
+- Prediction reliability
+- Actual acquisition costs
+- Realized financial returns
+- Customer willingness to pay
+
+:::
+
+::::
+
+**Use AI to identify opportunities, not to automate purchasing decisions.**
+
+::: {.notes}
+Anna — 45 seconds.
+
+We recommend using the five-feature GBQR model as a screening tool rather than an automated purchasing system.
+
+The model identifies candidates for manual investigation. Buyers must verify condition, authenticity, provenance, fees and resale liquidity.
+
+The potential business opportunity is an AI-powered watch scouting service that monitors auction listings and provides curated alerts.
+
+However, profitability and customer willingness to pay remain unvalidated.
+
+We would reconsider our recommendation if market changes reduce model reliability, false leads create excessive review costs, or transaction costs eliminate potential discounts.
+
+Confirm the screening formula before deployment. A listing priced 10% below predicted value is mathematically different from requiring predicted value to be 10% above the catalogue midpoint.
 :::
